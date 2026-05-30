@@ -1,0 +1,25 @@
+name: flutter_banuba_ar
+description: >
+  Flutter plugin for the Banuba augmented reality SDK. Provides camera capture,
+  AR effect loading/switching, and a stream of AR-processed frames (RGBA/BGRA)
+  for use in live streaming, recording, or preview.
+version: 0.1.0
+homepage: https://github.com/daniel-py/flutter_banuba_ar
+repository: https://github.com/daniel-py/flutter_banuba_ar
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.banuba.flutter_banuba_ar
+        pluginClass: FlutterBanubaArPlugin
+      ios:
+        pluginClass: FlutterBanubaArPlugin
