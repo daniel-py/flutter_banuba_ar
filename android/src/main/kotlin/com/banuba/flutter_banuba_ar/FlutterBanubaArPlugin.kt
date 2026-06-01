@@ -8,6 +8,7 @@ import android.view.SurfaceView
 import android.view.ViewGroup
 import android.app.Activity
 import android.content.Context
+import androidx.lifecycle.LifecycleOwner
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware
 import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding
@@ -165,7 +166,7 @@ class FlutterBanubaArPlugin : FlutterPlugin, MethodChannel.MethodCallHandler,
 
             Log.d(TAG, "Creating Player, CameraDevice, FrameOutput...")
             banubaPlayer = Player()
-            cameraDevice = CameraDevice(ctx, act)
+            cameraDevice = CameraDevice(ctx, act as LifecycleOwner)
             currentLens = CameraDeviceConfigurator.LensSelector.FRONT
             nativeFrameCount = 0
 
