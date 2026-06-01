@@ -1,3 +1,7 @@
+## 0.1.1
+
+* Fix: Banuba Maven repository now injects into root project so consuming apps can resolve `com.banuba.sdk` dependencies without manual repo setup
+
 ## 0.1.0
 
 * Initial release
